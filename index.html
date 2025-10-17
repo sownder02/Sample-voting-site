@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color:black;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    form {
+      background-color: white;
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      width: 300px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color:red;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    input[type="text"],
+    input[type="password"] {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    input[type="button"] {
+      width: 100%;
+      padding: 10px;
+      background-color:blue;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    input[type="submit"]:hover {
+      background-color: red;
+    }
+    h1{
+      background-color:white;   
+      color:red;
+     }
+  </style>
+</head>
+<body>
+    <form action="/login" method="POST">
+    <h2>Voting Login</h2>
+
+    <label for="username">Name</label>
+    <input type="text" id="username" name="username" required>
+
+    <label for="password">Voter Id</label>
+    <input type="password" id="password" name="password" required>
+
+    <a href="frames.html"><input type="button" value="Login"></a>
+  </form>
+
+</body>
+</html>
